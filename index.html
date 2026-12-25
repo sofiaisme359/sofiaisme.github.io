@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>petals & daydreams ♡</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #fff8fa;
+  color: #765363;
+  font-family: Georgia, serif;
+}
+
+header {
+  text-align: center;
+  padding: 38px 15px 20px;
+  background: #f8e5ed;
+}
+
+h1 {
+  font-size: clamp(35px, 8vw, 58px);
+  font-weight: normal;
+  font-style: italic;
+  margin: 10px;
+}
+
+header p { letter-spacing: 2px; font-size: 11px; }
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding: 16px;
+  background: #fff;
+  border-bottom: 1px solid #f0dce5;
+}
+
+nav a {
+  color: #966b80;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+nav a:hover { color: #d27fa3; }
+
+.hero {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.hero img {
+  width: 100%;
+  max-height: 330px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+h2 { font-style: italic; font-weight: normal; }
+
+section {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #f8e8ef;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+button {
+  border: 0;
+  border-radius: 20px;
+  padding: 11px 18px;
+  background: #d99ab4;
+  color: white;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button:hover { background: #bd7895; }
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #f8e5ed;
+  font-size: 12px;
+}
+
+#answer { margin-top: 15px; font-style: italic; }
+</style>
+</head>
+
+<body>
+<header>
+  <p>♡ A LITTLE CORNER OF THE INTERNET ♡</p>
+  <h1>petals & daydreams</h1>
+  <p>little things, lovely moments, and everything in between</p>
+</header>
+
+<nav>
+  <a href="#home">home</a>
+  <a href="#diary">the diary</a>
+  <a href="#play">playroom</a>
+  <a href="#favorites">favorites</a>
+  <a href="#about">about</a>
+</nav>
+
+<main>
+<div class="hero" id="home">
+  <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1200"
+       alt="Soft pink flowers">
+  <h2>Welcome, lovely ♡</h2>
+  <p>A place for my thoughts, favorite things, little obsessions, and everything in between.</p>
+</div>
+
+<section id="diary">
+  <h2>♡ The little diary</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>Currently loving...</h3>
+      <p>Music, pretty outfits, good books, and little moments.</p>
+    </article>
+    <article class="card">
+      <h3>My latest update</h3>
+      <p>Welcome to my little website! More diary entries coming soon.</p>
+    </article>
+  </div>
+</section>
+
+<section id="play">
+  <h2>♡ The playroom</h2>
+  <div class="card">
+    <h3>Which Twilight character are you?</h3>
+    <p>Pick your favorite kind of day:</p>
+    <button onclick="showResult('Alice')">A spontaneous adventure</button>
+    <button onclick="showResult('Bella')">A quiet day with a book</button>
+    <button onclick="showResult('Jacob')">A fun day outside</button>
+    <p id="answer"></p>
+  </div>
+</section>
+
+<section id="favorites">
+  <h2>♡ My favorites</h2>
+  <div class="cards">
+    <div class="card"><h3>Music</h3><p>My current favorite songs ♡</p></div>
+    <div class="card"><h3>Books</h3><p>What I'm reading lately.</p></div>
+    <div class="card"><h3>Fashion</h3><p>Outfits and inspiration.</p></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>♡ A little about me</h2>
+  <p>Hi! Welcome to my website. This is my little space to share the things I love.</p>
+</section>
+</main>
+
+<footer>made with love & a little bit of pink ♡</footer>
+
+<script>
+function showResult(character) {
+  document.getElementById("answer").textContent =
+    "You got " + character + "! ♡";
+}
+</script>
+</body>
+</html>
